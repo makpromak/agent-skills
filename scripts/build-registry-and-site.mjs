@@ -1151,7 +1151,7 @@ function buildHomePage(skills) {
   const cardsHtml = skills
     .map(
       (s) => `<article class="skill-card" data-slug="${escHtml(s.slug)}" data-cat="${escHtml(s.category)}" data-search="${escHtml(
-        `${s.slug} ${s.title} ${s.description} ${s.tags.join(' ')} ${s.categoryTitle}`.toLowerCase()
+        `${s.slug} ${s.title} ${s.description} ${s.tags.join(' ')} ${s.category}`.toLowerCase()
       )}">
         <div>
           <div class="card-top">
@@ -1261,7 +1261,7 @@ function buildHomePage(skills) {
 
   <main class="wrap" id="catalog">
     <div class="controls">
-      <input type="search" id="skill-search" class="search-input" aria-label="Search 50 skills" placeholder="Press / to search 50 skills (e.g. supabase rls, llms.txt, stripe, nextjs 15, mcp, remotion)...">
+      <input type="search" id="skill-search" class="search-input" aria-label="Search 50 skills" placeholder="Press / to search 50 skills (supabase rls, llms.txt, stripe, nextjs 15, mcp)...">
       <select id="cat-filter" class="cat-select" aria-label="Filter by engineering track">
         <option value="">All 10 Engineering Tracks (50 skills)</option>
         ${CATEGORIES.map((c) => `<option value="${escHtml(c.id)}">${escHtml(c.id)} — ${escHtml(c.short)} (5)</option>`).join('')}

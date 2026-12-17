@@ -227,12 +227,13 @@ export function loadAllSkills(skillsDir = SKILLS_ROOT) {
       const estTokens = Math.round(bytes / 3.8);
       const sha256 = crypto.createHash('sha256').update(raw, 'utf8').digest('hex');
       const h1Match = body.match(/^#\s+(.+)$/m);
+      const rawTitle = h1Match ? h1Match[1].replace(/`/g, '').trim() : meta.name || skillEntry.name;
       const catInfo = catMap.get(catEntry.name) || { id: catEntry.name, title: catEntry.name, short: catEntry.name, order: 99 };
 
       skills.push({
         slug: meta.name || skillEntry.name,
         folderName: skillEntry.name,
-        title: h1Match ? h1Match[1].trim() : meta.name || skillEntry.name,
+        title: rawTitle,
         description: meta.description || '',
         version: meta.version || '1.0.0',
         category: meta.category || catEntry.name,
