@@ -1,0 +1,54 @@
+{
+  "name": "@makpromak/agent-skills",
+  "version": "1.0.0",
+  "description": "50 production AI coding agent skills + zero-dependency CLI installer, auto-stack recommender & on-demand MCP skill router for Claude Code, Cursor, Codex, Antigravity, Gemini CLI, Windsurf & GitHub Copilot.",
+  "type": "module",
+  "bin": {
+    "agent-skills": "./bin/agent-skills.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/agent-skills.mjs list",
+    "validate": "node ./bin/agent-skills.mjs validate",
+    "recommend": "node ./bin/agent-skills.mjs recommend",
+    "mcp": "node ./bin/agent-skills.mjs mcp",
+    "build:registry": "node ./scripts/build-registry-and-site.mjs",
+    "test": "node --test tests/agent-skills.test.mjs"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "cursor",
+    "cursor-rules",
+    "codex",
+    "antigravity",
+    "gemini-cli",
+    "windsurf",
+    "github-copilot",
+    "mcp",
+    "mcp-server",
+    "ai-agents",
+    "ai-coding",
+    "nextjs",
+    "supabase",
+    "llms-txt",
+    "geo",
+    "seo",
+    "devsecops",
+    "remotion",
+    "playwright",
+    "fastapi",
+    "postgres",
+    "developer-tools"
+  ],
+  "author": "Makariy Ivonchik (@MakaryProAI)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makpromak/agent-skills.git"
+  },
+  "homepage": "https://makpromak.github.io",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
