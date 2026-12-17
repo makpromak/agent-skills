@@ -308,7 +308,7 @@ function buildRepoReadme(skills) {
 
 1. **Auto-Stack Recommender (\`--recommend\`):** Point the CLI at any repo. It inspects \`package.json\`, \`pyproject.toml\`, \`Dockerfile\`, \`supabase/\`, \`prisma/\`, \`next.config.*\`, \`remotion.config.*\`, and \`.github/workflows/\` — then installs ONLY the 5–10 skills your codebase actually uses.
 2. **Compile Once -> Every Coding Agent:** Installs native \`.claude/skills/<id>/SKILL.md\`, \`.agents/skills/<id>/SKILL.md\` (Codex / Antigravity / Gemini CLI), \`.cursor/rules/<id>.mdc\` (with \`globs\` & \`alwaysApply: false\`), \`.windsurf/rules/\`, and \`.github/instructions/<id>.instructions.md\` (GitHub Copilot).
-3. **Zero-Context-Bloat MCP Router (\`agent-skills mcp\`):** Don't stuff 50 skills (~65,000 tokens) into every prompt. Run \`agent-skills mcp\` so your agent searches and loads the exact 1,200-token skill **on demand** mid-task.
+3. **Zero-Context-Bloat MCP Router (\`agent-skills mcp\`):** Don't stuff 50 skills (~106,400 tokens) into every prompt. Run \`agent-skills mcp\` so your agent searches and loads the exact ~2,100-token skill **on demand** mid-task.
 4. **Built for 2026 GEO & Agent Discovery:** Ships native \`llms.txt\`, \`llms-full.txt\`, SHA-256 verified \`skills.json\`, and 50 static documentation endpoints.
 
 ---
@@ -995,7 +995,12 @@ function buildSkillDetailPage(skill, allSkills) {
   <meta property="og:title" content="${escHtml(skill.title)} — Production AI Agent Skill">
   <meta property="og:description" content="${escHtml(skill.description)}">
   <meta property="og:url" content="${canonicalUrl}">
+  <meta property="og:image" content="${SITE_URL}/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="${escHtml(skill.title)} — Makary Pro 50 Production AI Agent Skills">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${SITE_URL}/og-cover.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -1203,7 +1208,12 @@ function buildHomePage(skills) {
   <meta property="og:title" content="50 Production AI Agent Skills + Auto-Stack CLI &amp; MCP Router">
   <meta property="og:description" content="Drop-in senior engineering playbooks for Next.js 15, Supabase RLS, GEO/llms.txt, MCP, FastAPI, Stripe, Docker, Remotion &amp; Playwright. Zero dependencies, MIT licensed.">
   <meta property="og:url" content="${SITE_URL}/">
+  <meta property="og:image" content="${SITE_URL}/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Makary Pro — 50 Production AI Agent Skills + Auto-Stack CLI + MCP Router">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${SITE_URL}/og-cover.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
